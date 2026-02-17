@@ -50,7 +50,7 @@ Hannah is looking for her keys. Sarah found them near the fruit bowl and will le
 Clone the repo:
 
 Bash
-git clone https://github.com/tirtha4542/your-repo-name.git
+git clone https://github.com/tirtha4542/AI-Text-Summarizer.git
 Install dependencies:
 
 Bash
